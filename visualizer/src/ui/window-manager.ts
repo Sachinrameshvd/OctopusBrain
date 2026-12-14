@@ -32,9 +32,10 @@ export interface ManagedWindowConfig {
   minHeight?: number;
   maxHeight?: number;
   handleSelector?: string;
+  defaultMinimized?: boolean;
 }
 
-const STORAGE_KEY = 'octopus_workspace_layout_v2';
+const STORAGE_KEY = 'octopus_workspace_layout_v3';
 
 export class WindowManager {
   private windows: Map<string, ManagedWindowConfig> = new Map();
@@ -156,6 +157,15 @@ export class WindowManager {
 
     if (maxHeight) {
       el.style.maxHeight = `${maxHeight}px`;
+    }
+
+    if (config.defaultMinimized) {
+      el.classList.add('window-minimized');
+      const minBtn = el.querySelector<HTMLButtonElement>('.btn-window-minimize');
+      if (minBtn) {
+        minBtn.innerHTML = ICONS.maximize(11, '#ffffff');
+        minBtn.title = 'Expand Window';
+      }
     }
   }
 

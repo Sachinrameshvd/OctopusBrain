@@ -167,11 +167,12 @@ class OctopusConnectomeApp {
         element: ctrlEl,
         title: 'System Controls',
         defaultPosition: { top: 76, left: 20 },
-        defaultDimensions: { width: 320, maxHeight: window.innerHeight - 215 },
-        minWidth: 260,
-        maxWidth: 520,
-        minHeight: 180,
+        defaultDimensions: { width: 264, maxHeight: window.innerHeight - 170 },
+        minWidth: 230,
+        maxWidth: 420,
+        minHeight: 160,
         maxHeight: window.innerHeight - 80,
+        defaultMinimized: true,
       });
     }
 
@@ -182,11 +183,12 @@ class OctopusConnectomeApp {
         element: inspEl,
         title: 'Neuroanatomy Inspector',
         defaultPosition: { top: 76, right: 20 },
-        defaultDimensions: { width: 420, maxHeight: window.innerHeight - 100 },
-        minWidth: 360,
-        maxWidth: 640,
-        minHeight: 340,
+        defaultDimensions: { width: 330, maxHeight: window.innerHeight - 100 },
+        minWidth: 280,
+        maxWidth: 520,
+        minHeight: 280,
         maxHeight: window.innerHeight - 80,
+        defaultMinimized: true,
       });
     }
 
@@ -197,11 +199,12 @@ class OctopusConnectomeApp {
         element: sigEl,
         title: 'Signal Trigger Dock',
         defaultPosition: { bottom: 20, left: 20, right: 20 },
-        defaultDimensions: { width: Math.min(window.innerWidth - 40, 1380) },
+        defaultDimensions: { width: Math.min(window.innerWidth - 40, 1080) },
         minWidth: 320,
         maxWidth: window.innerWidth - 20,
         minHeight: 90,
-        maxHeight: 450,
+        maxHeight: 380,
+        defaultMinimized: true,
       });
     }
 
