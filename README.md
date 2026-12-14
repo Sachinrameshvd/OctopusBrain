@@ -1,6 +1,6 @@
 # 🐙 OctopusBrain: Decentralized-Centralized Cephalopod Neural Architecture
 
-[![CI](https://github.com/octopus-brain/octopus-brain/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
+[![CI](https://github.com/Sachinrameshvd/OctopusBrain/actions/workflows/ci.yml/badge.svg)](https://github.com/Sachinrameshvd/OctopusBrain/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-67%20passed-brightgreen.svg)]()
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sachinrameshvd/OctopusBrain/blob/main/notebooks/octopus_brain_quickstart.ipynb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
