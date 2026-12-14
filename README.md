@@ -11,11 +11,9 @@
 
 > **A biological neural network architecture inspired by cephalopod nervous system organization — featuring 8 autonomous peripheral arm ganglia, event-triggered sparse communication, dynamic coalition attention binding, continuous 3D soft-body muscular hydrostat physics, and zero-dependency WebAssembly deployment.**
 
-<p align="center">
-  <img src="./assets/OctopusBrain_Connectome.gif" alt="OctopusBrain 3D Connectome & Coalition Firing" width="800" />
-  <br />
-  <em>3D Cephalopod Connectome Simulation — peripheral sensory surprise triggering central coalition binding (<a href="./assets/OctopusBrain_Connectome.mp4">Watch Full 1080p MP4</a>)</em>
-</p>
+![OctopusBrain 3D Connectome & Coalition Firing](./assets/OctopusBrain_Connectome.gif)
+
+*3D Cephalopod Connectome Simulation — peripheral sensory surprise triggering central coalition binding ([Watch Full 1080p MP4](./assets/OctopusBrain_Connectome.mp4))*
 
 ---
 
